@@ -50,3 +50,5 @@ footer{background:#f5eedf;color:#30332d;border-top:5px solid #c89238}footer h2{c
 @media(max-width:640px){.hero{padding:28px 0 34px}.hero-grid,.people-intro,.funding-preview-grid,.faq-grid,.evidence-links{grid-template-columns:1fr}.hero-copy h1{font-size:2.35rem}.hero-services{gap:7px;margin:18px 0}.hero-grid{gap:24px}.mayor-feature{width:100%}.people-photo{max-width:340px;margin:auto}.people-intro{gap:26px}.funding-preview-grid{gap:24px}.funding-preview .btn{justify-self:start}.nav{min-height:130px}.hero .actions{gap:12px}.hero .actions .btn{width:auto;flex:1}.support-option{padding:24px}}
 
 #send .btn{background:#286351;border-color:#286351;color:#fff}#connection .btn{background:#805c1e;border-color:#805c1e;color:#fff}.page-get-support .page-intro{border-bottom-color:#739783}.page-programmes .page-intro{border-bottom-color:#d39a48}.page-about .page-intro{border-bottom-color:#bc714d}.page-resources .page-intro{border-bottom-color:#8b9b71}.page-our-work .page-intro{border-bottom-color:#739783}
+
+[data-event-ends][hidden] { display: none; }
