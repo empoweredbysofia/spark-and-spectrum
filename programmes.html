@@ -1,39 +1,12 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Programmes | Spark &amp; Spectrum CIC</title><meta content="Practical SEND guidance, wellbeing support and community connection for families in Derby." name="description"/><link href="styles.css?v=community-4" rel="stylesheet"/><link href="https://www.sparkandspectrum.org.uk/programmes.html" rel="canonical"/><style>.page-programmes .programme-actions{display:grid;gap:8px;margin-top:auto}.page-programmes .programme-actions a{margin-top:0;display:flex;align-items:center;min-height:44px;padding:8px 0;overflow-wrap:anywhere}.page-programmes .programme-status{font-size:.9rem;font-weight:700;color:var(--navy);background:var(--cream);padding:8px 12px;border-radius:6px}.page-programmes .programme-body>p{margin-bottom:16px}.page-programmes .programme-body h3{overflow-wrap:anywhere}.page-programmes .short-about>a,.page-programmes #commission-programmes .actions>a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;font-weight:700}.page-programmes .programme[id]{scroll-margin-top:170px}.page-programmes #outreach-partnerships{scroll-margin-top:170px}
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Programmes | Spark &amp; Spectrum CIC</title><meta content="Practical SEND guidance, wellbeing support and community connection for families in Derby." name="description"/><link href="styles.css?v=community-4" rel="stylesheet"/><link href="https://www.sparkandspectrum.org.uk/programmes.html" rel="canonical"/><style>.page-programmes .programme-actions{display:grid;gap:8px;margin-top:auto}.page-programmes .programme-actions a{margin-top:0;display:flex;align-items:center;min-height:44px;padding:8px 0;overflow-wrap:anywhere}.page-programmes .programme-body>p{margin-bottom:16px}.page-programmes .programme-body h3{overflow-wrap:anywhere}.page-programmes .short-about>a,.page-programmes #commission-programmes .actions>a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;font-weight:700}.page-programmes .programme[id]{scroll-margin-top:170px}
 #outreach-partnerships {
   background: #faf4e8;
   border-block: 1px solid #e6ddcf;
 }
 #outreach-partnerships h2 {
   color: #365440;
-}
-#outreach-partnerships .faq-grid article {
-  background: var(--outreach-card-bg, #edf4ee);
-  border-top: 4px solid var(--outreach-accent, #45694f);
-}
-#outreach-partnerships .faq-grid article:nth-child(2) {
-  --outreach-card-bg: #faecdf;
-  --outreach-accent: #a64c17;
-}
-#outreach-partnerships .faq-grid article:nth-child(3) {
-  --outreach-card-bg: #f1eaf6;
-  --outreach-accent: #67369a;
-}
-#outreach-partnerships .faq-grid article:nth-child(4) {
-  --outreach-card-bg: #fbf1d7;
-  --outreach-accent: #946719;
-}
-#outreach-partnerships .faq-grid a,
-#outreach-partnerships .actions + p a {
-  text-decoration: underline;
-  text-underline-offset: .15em;
-}
-#outreach-partnerships .actions {
-  margin-block: 26px 14px;
-}
-#outreach-partnerships .actions + p {
-  margin-bottom: 0;
 }
 
 #outreach-partnerships .outreach-intro {
@@ -63,9 +36,6 @@
   }
 }
 
-#outreach-partnerships .faq-grid {
-  margin-bottom: 26px;
-}
 #outreach-partnerships .outreach-example {
   margin: 0 0 26px;
   padding: 14px;
@@ -108,9 +78,6 @@
 #outreach-partnerships .outreach-example h3 {
   color: #365440;
 }
-#outreach-partnerships .faq-grid h3 {
-  color: var(--outreach-accent, #45694f);
-}
 .page-programmes .page-links a[href="#professional-support"],
 .page-programmes .page-links a[href="#outreach-partnerships"],
 #professional-support .professional-actions a {
@@ -123,49 +90,151 @@
   border-color: #b86b40;
   color: #79340e;
 }
-.page-programmes .page-links a[href="#outreach-partnerships"],
-#outreach-partnerships .actions .btn {
+
+.page-programmes .page-links {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  max-width: 940px;
+}
+.page-programmes .page-links a {
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+.page-programmes .programme-actions .programme-enquiry {
+  width: fit-content;
+  padding: 8px 14px;
+  background: #edf4ee;
+  color: #365440;
+  border: 1px solid #7f9b84;
+  border-radius: 8px;
+  text-decoration: none;
+}
+.page-programmes .programme-actions .programme-enquiry:hover {
+  background: #dceadd;
+  text-decoration: underline;
+}
+.page-programmes .section-intro a,
+#outreach-partnerships details a {
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+.page-programmes #programmes,
+.page-programmes #commission-programmes,
+.page-programmes #professional-support {
+  scroll-margin-top: 36px;
+}
+#outreach-partnerships {
+  scroll-margin-top: 36px;
+}
+#outreach-partnerships .outreach-budget {
+  padding: clamp(16px,3vw,28px);
+  background: #f1eaf6;
+  border: 1px solid #d6c3e4;
+  border-left: 4px solid #67369a;
+  border-radius: 12px;
+}
+#outreach-partnerships .outreach-budget h3 {
+  color: #512475;
+  margin-bottom: 8px;
+}
+#outreach-partnerships .outreach-budget p {
+  max-width: 76ch;
+  margin-bottom: 16px;
+}
+#outreach-partnerships .outreach-budget .btn {
   background: #67369a;
   border-color: #67369a;
   color: #fff;
 }
-.page-programmes .page-links a[href="#outreach-partnerships"]:hover,
-#outreach-partnerships .actions .btn:hover {
+#outreach-partnerships .outreach-budget .btn:hover {
   background: #512475;
   border-color: #512475;
 }
+#outreach-partnerships .outreach-questions {
+  display: grid;
+  gap: 10px;
+  margin-block: 18px 26px;
+}
+#outreach-partnerships details {
+  background: #fffdf8;
+  border: 1px solid #dedbcc;
+  border-radius: 8px;
+}
+#outreach-partnerships summary {
+  min-height: 44px;
+  padding: 12px 16px;
+  color: #365440;
+  font-weight: 700;
+  cursor: pointer;
+}
+#outreach-partnerships summary:hover {
+  text-decoration: underline;
+}
+#outreach-partnerships details p {
+  max-width: 78ch;
+  margin: 0;
+  padding: 0 16px 16px;
+}
+#outreach-partnerships .outreach-example {
+  margin-bottom: 0;
+}
+@media (min-width: 820px) {
+  #outreach-partnerships .outreach-example {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 18px;
+  }
+  #outreach-partnerships .outreach-example figcaption {
+    padding: 12px;
+  }
+}
+@media (max-width: 420px) {
+  .page-programmes .page-links {
+    grid-template-columns: 1fr;
+  }
+}
+.page-programmes .page-links a[href="#outreach-partnerships"] {
+  background: #67369a;
+  border-color: #67369a;
+  color: #fff;
+}
+.page-programmes .page-links a[href="#outreach-partnerships"]:hover {
+  background: #512475;
+}
 </style></head><body class="page-programmes"><a class="skip-link" href="#main-content">Skip to content</a><header><div class="container nav"><a aria-label="Spark and Spectrum CIC home" class="brand" href="index.html"><img alt="Spark and Spectrum CIC" decoding="async" height="365" loading="eager" src="images/spark-spectrum-logo.svg" width="530"/></a><button aria-controls="primary-navigation" aria-expanded="false" aria-label="Open menu" class="menu-toggle">☰</button><nav aria-label="Primary navigation" class="nav-links" id="primary-navigation"><a href="get-support.html">Get Support</a><a href="whats-on.html">What’s On</a><a aria-current="page" href="programmes.html">Programmes</a><a href="about.html">About Us</a><a href="index.html#contact">Contact</a></nav></div></header><main id="main-content">
-<section class="page-intro"><div class="container"><div class="breadcrumb"><a href="index.html">Home</a><span aria-hidden="true"> / </span><span>Our programmes</span></div><p class="eyebrow">SPARK &amp; SPECTRUM CIC</p><h1>Our programmes</h1><p>Emotional capacity building, practical SEND guidance and community connection in Derby.</p><nav aria-label="Programme options" class="page-links"><a href="#programmes">Find support for yourself or your family</a><a href="#commission-programmes">Bring a programme to your organisation</a><a href="#professional-support">Referrals &amp; partnerships</a><a href="#outreach-partnerships">Paid outreach partnerships</a></nav></div></section>
+<section class="page-intro"><div class="container"><div class="breadcrumb"><a href="index.html">Home</a><span aria-hidden="true"> / </span><span>Our programmes</span></div><p class="eyebrow">SPARK &amp; SPECTRUM CIC</p><h1>Our programmes</h1><p>Emotional capacity building, practical SEND guidance and community connection in Derby.</p><nav aria-label="Programme options" class="page-links"><a href="#programmes">Find a programme for your family</a><a href="#commission-programmes">Book a programme for your organisation</a><a href="#professional-support">Refer a family or book training</a><a href="#outreach-partnerships">Paid outreach partnerships</a></nav></div></section>
 <section class="section" id="outreach-partnerships" aria-labelledby="outreach-heading">
   <div class="container">
     <div class="outreach-intro">
       <div>
         <h2 class="section-title" id="outreach-heading">Paid community outreach partnerships</h2>
-        <p>Trying to reach families in Derby who don’t usually hear about or feel able to take part in your services? Commission Spark &amp; Spectrum CIC to help you shape outreach around what families need to feel comfortable taking part.</p>
+        <p>Commission Spark &amp; Spectrum CIC to help you reach Derby families, design accessible outreach and deliver sessions in familiar community settings.</p>
       </div>
       <figure class="outreach-photo">
         <img src="images/spark-community-gathering.webp" alt="Members of the Spark &amp; Spectrum community sitting around a café table" width="810" height="1440" loading="lazy" decoding="async"/>
       </figure>
     </div>
-    <div class="faq-grid">
-      <article>
-        <h3>Can we collaborate on outreach without a budget?</h3>
-        <p>If you’re asking Spark &amp; Spectrum CIC to reach local families, promote your project, recruit participants or help plan and deliver an activity, please include a budget for our work. Outreach takes staff time, planning and follow-up. If you’re applying for funding, get in touch early so we can discuss the scope and what to budget for.</p>
-      </article>
-      <article>
-        <h3>Why work with Spark &amp; Spectrum?</h3>
-        <p>We build relationships with Derby families week by week through Chaii &amp; Chat, SEND Paperwork Without Panic and EmpowerED Minds. We bring lived experience of SEND and disability, know the barriers families face when accessing services and can engage in English, Urdu, Punjabi and Potwari. Families can ask questions in familiar settings and in a language they feel comfortable using. <a href="our-work.html">See our work in Derby</a>.</p>
-      </article>
-      <article>
-        <h3>What can you help our organisation do?</h3>
-        <p>Schools, councils, health services, charities and other organisations can commission us to plan and deliver an outreach session, host a listening group, help families understand a service or work with you on a referral pathway. We’ll agree what you want to achieve, who you want to reach and how families can take part.</p>
-      </article>
-      <article>
-        <h3>How much does it cost and how do we start?</h3>
-        <p>We quote based on the work involved. Tell us who you want to reach, what you want to achieve, your timeframe and your budget or funding position. We’ll agree the scope and fee with you before work begins.</p>
-      </article>
+    <div class="outreach-budget">
+      <h3>Can we collaborate on outreach without a budget?</h3>
+      <p>Outreach is paid work. Please budget for our time if you want us to reach families, promote a project, recruit participants or help plan and deliver an activity. If you’re applying for funding, you can contact us early to discuss what to include in your budget.</p>
+      <a class="btn primary" href="mailto:sparkandspectrumcic@gmail.com?subject=Paid%20outreach%20partnership%20enquiry&amp;body=Hello%20Spark%20%26%20Spectrum%20team%2C%0A%0AI%27d%20like%20to%20discuss%20a%20paid%20outreach%20partnership.%0A%0AName%20and%20organisation%3A%0AWho%20we%27d%20like%20to%20reach%3A%0AWhat%20we%27d%20like%20to%20achieve%3A%0ALocation%20and%20timeframe%3A%0ABudget%20or%20funding%20available%3A%0A">Enquire about paid outreach</a>
     </div>
-    <div class="actions"><a class="btn primary" href="mailto:sparkandspectrumcic@gmail.com?subject=Paid%20outreach%20partnership%20enquiry&amp;body=Hello%20Spark%20%26%20Spectrum%20team%2C%0A%0AI%27d%20like%20to%20discuss%20a%20paid%20outreach%20partnership.%0A%0AName%20and%20organisation%3A%0AWho%20we%27d%20like%20to%20reach%3A%0AWhat%20we%27d%20like%20to%20achieve%3A%0ALocation%20and%20timeframe%3A%0ABudget%20or%20funding%20available%3A%0A">Enquire about paid outreach</a></div>
+    <div class="outreach-questions">
+      <details>
+        <summary>Why work with Spark &amp; Spectrum?</summary>
+        <p>We build relationships with Derby families week by week through Chaii &amp; Chat, SEND Paperwork Without Panic and EmpowerED Minds. We bring lived experience of SEND and disability, know the barriers families face when accessing services and can engage in English, Urdu, Punjabi and Potwari. Families can ask questions in familiar settings and in a language they feel comfortable using. <a href="our-work.html">See our work in Derby</a>.</p>
+      </details>
+      <details>
+        <summary>What can you help our organisation do?</summary>
+        <p>Schools, councils, health services, charities and other organisations can commission us to plan and deliver an outreach session, host a listening group, help families understand a service or work with you on a referral pathway. We’ll agree what you want to achieve, who you want to reach and how families can take part.</p>
+      </details>
+      <details>
+        <summary>How much does it cost and how do we start?</summary>
+        <p>We quote based on the work involved. Tell us who you want to reach, what you want to achieve, your timeframe and your budget or funding position. We’ll agree the scope and fee with you before work begins.</p>
+      </details>
+    </div>
     <figure class="outreach-example">
       <div class="outreach-example-photos">
         <img src="images/st-james-outreach-group.webp" width="960" height="720" alt="Sofia leads a session with participants seated around tables at St James Centre" loading="lazy" decoding="async"/>
@@ -176,38 +245,37 @@
         <p>Sofia Iqbal, our Wellness and Emotional Capacity Educator, led a session that brought together Spark &amp; Spectrum CIC clients and people who use St James Centre’s services.</p>
       </figcaption>
     </figure>
-    <p>Looking for support for yourself or your family? <a href="get-support.html">Visit Get Support</a>.</p>
   </div>
 </section>
 <section class="section" id="programmes">
 <div class="container">
 <h2 class="section-title">Explore our programmes</h2>
-<p class="section-intro">Explore the options below, then ask about dates, venues, costs and available places. You do not need to know exactly what support you need before getting in touch.</p><div class="programmes">
+<p class="section-intro">Choose a programme below to ask about dates, venues, costs or access needs. If you’re unsure where to start, <a href="get-support.html">contact us about support for you or your family</a>.</p><div class="programmes">
 <article class="programme programme-em" id="empowered-minds-circle">
 <div class="programme-photo"><img alt="Sofia Iqbal, facilitator of EmpowerED Minds Circle" class="real-photo" decoding="async" height="709" loading="lazy" src="images/sofia-iqbal-profile.jpeg" width="709"/></div>
-<div class="programme-body"><h3>EmpowerED Minds Circle</h3><p>For women experiencing overwhelm or wanting space for themselves. Understand your emotions, build emotional capacity and connect with others through guided reflection and discussion.</p><p><strong>What to expect:</strong> Six-week community programme delivered through Spark &amp; Spectrum CIC.</p><p class="programme-status">Ask about dates and places</p><div class="programme-actions"><a href="mailto:sparkandspectrumcic@gmail.com?subject=EmpowerED%20Minds%20Circle%3A%20community%20programme%20enquiry">Ask about joining the community Circle</a><a href="mailto:sparkandspectrumcic@gmail.com?subject=Commissioning%20enquiry%3A%20EmpowerED%20Minds%20Circle">Commission this programme</a><a href="images/empowered-circle-poster.jpg" rel="noopener" target="_blank">View programme poster (opens in a new tab)</a></div></div>
+<div class="programme-body"><h3>EmpowerED Minds Circle</h3><p>For women experiencing overwhelm or wanting space for themselves. Understand your emotions, build emotional capacity and connect with others through guided reflection and discussion.</p><p><strong>What to expect:</strong> Six-week community programme delivered through Spark &amp; Spectrum CIC.</p><div class="programme-actions"><a class="programme-enquiry" href="mailto:sparkandspectrumcic@gmail.com?subject=EmpowerED%20Minds%20Circle%3A%20community%20programme%20enquiry">Ask about joining the community Circle</a><a href="mailto:sparkandspectrumcic@gmail.com?subject=Commissioning%20enquiry%3A%20EmpowerED%20Minds%20Circle">Commission this programme</a><a href="images/empowered-circle-poster.jpg" rel="noopener" target="_blank">View poster (opens in a new tab)</a></div></div>
 </article>
 <article class="programme" id="send-paperwork">
 <div class="programme-photo"><img alt="Selina Afzal, facilitator of SEND Paperwork Without Panic" class="real-photo" decoding="async" height="1020" loading="lazy" src="images/selina-programme-profile.svg" width="709"/></div>
-<div class="programme-body"><h3>SEND Paperwork Without Panic</h3><p>For parents and carers navigating special educational needs and disabilities (SEND). Get practical guidance on organising information, understanding education, health and care plans (EHCPs), and identifying next steps.</p><p><strong>What to expect:</strong> Six-week group programme. Use the enquiry form to ask about the programme or individual paperwork support.</p><p class="programme-status">Ask about dates and places</p><div class="programme-actions"><a href="https://form.jotform.com/262165407296057">Start a SEND support enquiry</a><a href="mailto:sparkandspectrumcic@gmail.com?subject=Commissioning%20enquiry%3A%20SEND%20Paperwork%20Without%20Panic">Commission this programme</a><a href="images/send-paperwork-poster.jpg" rel="noopener" target="_blank">View programme poster (opens in a new tab)</a></div></div>
+<div class="programme-body"><h3>SEND Paperwork Without Panic</h3><p>For parents and carers navigating special educational needs and disabilities (SEND). Get practical guidance on organising information, understanding education, health and care plans (EHCPs), and identifying next steps.</p><p><strong>What to expect:</strong> Six-week group programme. Use the enquiry form to ask about the programme or individual paperwork support.</p><div class="programme-actions"><a class="programme-enquiry" href="https://form.jotform.com/262165407296057">Start a SEND support enquiry</a><a href="mailto:sparkandspectrumcic@gmail.com?subject=Commissioning%20enquiry%3A%20SEND%20Paperwork%20Without%20Panic">Commission this programme</a><a href="images/send-paperwork-poster.jpg" rel="noopener" target="_blank">View poster (opens in a new tab)</a></div></div>
 </article>
 <article class="programme" id="understanding-your-spark">
 <div class="programme-photo"><img alt="A Spark &amp; Spectrum facilitator leading a support session" class="real-photo" decoding="async" height="2208" loading="lazy" src="images/support-session-facilitator.jpeg" width="1242"/></div>
-<div class="programme-body"><h3>Understanding Your Spark</h3><p>For children, young people and families exploring individual needs and strengths. Neurodiversity-affirming support to help you understand what may be helpful at home, in education and in everyday life.</p><p><strong>What to expect:</strong> Contact us to discuss who the support is for and the format available.</p><p class="programme-status">Ask about dates and places</p><div class="programme-actions"><a href="mailto:sparkandspectrumcic@gmail.com?subject=Understanding%20Your%20Spark%20enquiry">Enquire about Understanding Your Spark</a></div></div>
+<div class="programme-body"><h3>Understanding Your Spark</h3><p>For children, young people and families exploring individual needs and strengths. Neurodiversity-affirming support to help you understand what may be helpful at home, in education and in everyday life.</p><p><strong>What to expect:</strong> Contact us to discuss who the support is for and the format available.</p><div class="programme-actions"><a class="programme-enquiry" href="mailto:sparkandspectrumcic@gmail.com?subject=Understanding%20Your%20Spark%20enquiry">Enquire about Understanding Your Spark</a></div></div>
 </article>
 <article class="programme" id="walk-talk-connect">
 <div class="programme-photo"><img alt="Spark &amp; Spectrum ambassador at a community event" class="real-photo" decoding="async" height="1560" loading="lazy" src="images/archive-52d943d7b763.jpeg" width="878"/></div>
-<div class="programme-body"><h3>Walk, Talk &amp; Connect</h3><p>For people looking for company and community connection. Walk, talk and meet others in a welcoming space. Tell us about access or mobility needs so we can discuss a suitable option.</p><p><strong>What to expect:</strong> Community walks in Derby. Ask about the route, pace, meeting point and next date.</p><p class="programme-status">Ask about dates and places</p><div class="programme-actions"><a href="mailto:sparkandspectrumcic@gmail.com?subject=Walk%2C%20Talk%20%26%20Connect%20enquiry">Ask about the next walk</a></div></div>
+<div class="programme-body"><h3>Walk, Talk &amp; Connect</h3><p>For people looking for company and community connection. Walk, talk and meet others in a welcoming space. Tell us about access or mobility needs so we can discuss a suitable option.</p><p><strong>What to expect:</strong> Community walks in Derby. Ask about the route, pace, meeting point and next date.</p><div class="programme-actions"><a class="programme-enquiry" href="mailto:sparkandspectrumcic@gmail.com?subject=Walk%2C%20Talk%20%26%20Connect%20enquiry">Ask about the next walk</a></div></div>
 </article>
 
-<article class="programme" id="pause-create"><div class="programme-photo"><img alt="Pause &amp; Create programme poster" decoding="async" height="1491" loading="lazy" src="images/pause-create-poster.jpg" width="1055"/></div><div class="programme-body"><h3>Pause &amp; Create</h3><p>For women wanting a gentle opportunity to pause and connect. Guided creative wellbeing sessions include art-based breathing, breath drawing and relaxation.</p><p><strong>What to expect:</strong> Contact us about upcoming sessions, the format and any access needs.</p><p class="programme-status">Ask about dates and places</p><div class="programme-actions"><a href="mailto:sparkandspectrumcic@gmail.com?subject=Pause%20%26%20Create%20session%20enquiry">Ask about attending Pause &amp; Create</a><a href="mailto:sparkandspectrumcic@gmail.com?subject=Commissioning%20enquiry%3A%20Pause%20%26%20Create">Commission this programme</a><a href="images/pause-create-poster.jpg" rel="noopener" target="_blank">View programme poster (opens in a new tab)</a></div></div></article></div>
+<article class="programme" id="pause-create"><div class="programme-photo"><img alt="Pause &amp; Create programme poster" decoding="async" height="1491" loading="lazy" src="images/pause-create-poster.jpg" width="1055"/></div><div class="programme-body"><h3>Pause &amp; Create</h3><p>For women wanting a gentle opportunity to pause and connect. Guided creative wellbeing sessions include art-based breathing, breath drawing and relaxation.</p><p><strong>What to expect:</strong> Contact us about upcoming sessions, the format and any access needs.</p><div class="programme-actions"><a class="programme-enquiry" href="mailto:sparkandspectrumcic@gmail.com?subject=Pause%20%26%20Create%20session%20enquiry">Ask about attending Pause &amp; Create</a><a href="mailto:sparkandspectrumcic@gmail.com?subject=Commissioning%20enquiry%3A%20Pause%20%26%20Create">Commission this programme</a><a href="images/pause-create-poster.jpg" rel="noopener" target="_blank">View poster (opens in a new tab)</a></div></div></article></div>
 </div>
 </section><section class="section soft" id="joining"><div class="container short-about"><h2>What happens when you enquire?</h2><p>Tell us which programme interests you, or briefly explain what you need help with. Our team will discuss suitable options, current dates, venues, costs and available places. An enquiry does not confirm a booking.</p><p>Please tell us about language, mobility or other access needs so we can discuss what would help.</p></div></section><section class="section" id="commission-programmes"><div class="container"><h2 class="section-title">Bring a programme to your organisation</h2><p>We welcome enquiries from schools, family hubs, women’s services and community organisations. Choose “Commission this programme” on a programme above, or tell us what your group needs.</p><p>We’ll discuss the audience, aims, group size, delivery format, access needs, costs and funding before agreeing the next steps.</p><div class="actions"><a href="mailto:sparkandspectrumcic@gmail.com?subject=Programme%20commissioning%20or%20hosting%20enquiry">Discuss commissioning or hosting</a></div></div></section>
 <section class="section soft"><div class="container"><div class="professional-box" id="professional-support">
 <div>
-<h2>For professionals &amp; organisations</h2>
+<h2>Referrals, training and talks</h2>
 <p>If you work with children, young people or families, there are several ways to connect with Spark &amp; Spectrum. We welcome conversations with schools, SEND professionals, health services, community organisations and local partners.</p>
-<p><a href="#outreach-partnerships">Find out how to commission community outreach</a></p>
+
 <h3>Refer a family or become a referral partner</h3><p>Schools, health services, family hubs and community organisations can partner with us to build trust with local families and make it easier for them to find support. Get in touch to discuss which families we can help, how to introduce them to us and how we can work together in your setting.</p>
 <h3>Book training, a talk or a workshop</h3><ul>
 <li><strong>SEND training for staff and volunteers.</strong> Practical sessions on autism, ADHD, masking, sensory needs and how to support families in ways that recognise their culture and circumstances.</li>
