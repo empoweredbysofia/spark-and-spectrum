@@ -76,6 +76,52 @@
 .recognition-photo img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
 .recognition-photo figcaption{margin-top:.5rem;font-size:.875rem;color:var(--muted)}
 @media(max-width:640px){.recognition-card.sba-recognition,.recognition-card.derby-recognition{grid-template-columns:minmax(0,1fr)}.recognition-card .recognition-photo{max-width:18rem}}
+
+.page-index .funder-link {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .5rem 1.25rem;
+  margin-top: 1.25rem;
+  padding: .9rem 1rem;
+  border-left: 3px solid var(--home-gold);
+  background: var(--home-cream);
+}
+.page-index .funder-link p { margin: 0; }
+.page-index .funder-link strong { color: var(--home-plum); margin-right: .4rem; }
+.page-index #upcoming-events { background: #f0f6f4; }
+.page-index #upcoming-events .section-heading { margin-bottom: 1rem; }
+.page-index #upcoming-events .section-heading h2 { margin-bottom: .25rem; }
+.page-index #upcoming-events .event-summary {
+  margin-top: .85rem;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border-left: 3px solid var(--home-teal);
+  gap: 1rem 1.5rem;
+}
+.page-index #upcoming-events .event-date {
+  margin-bottom: .35rem;
+  color: var(--home-plum);
+  font-size: .9rem;
+  font-weight: 700;
+}
+.page-index #upcoming-events h3 { margin-bottom: .5rem; }
+.page-index #upcoming-events .event-details { color: var(--muted); }
+.page-index #upcoming-events .event-summary .btn {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: var(--home-teal);
+  border-color: var(--home-teal);
+  color: #fff;
+}
+.page-index #upcoming-events .event-summary .btn:hover { background: #104e43; }
+@media (max-width: 640px) {
+  .page-index .funder-link span { display: block; }
+  .page-index #upcoming-events .event-summary .btn { width: 100%; }
+}
 </style></head><body class="page-index"><a class="skip-link" href="#main-content">Skip to content</a><header><div class="container nav"><a class="brand" href="index.html" aria-label="Spark and Spectrum CIC home"><img src="images/spark-spectrum-logo.svg" alt="Spark and Spectrum CIC" width="530" height="365" loading="eager" decoding="async"></a><button class="menu-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open menu">☰</button><nav id="primary-navigation" class="nav-links" aria-label="Primary navigation"><a href="https://form.jotform.com/262165407296057">Initial support form</a><a href="whats-on.html">What’s On</a><a href="programmes.html">Programmes</a><a href="programmes.html#outreach-partnerships">Outreach Services</a><a href="index.html#latest-news">Awards &amp; Recognition</a><a href="about.html">About Us</a><a href="index.html#contact">Contact</a></nav></div></header><main id="main-content"><section class="hero"><div class="container hero-grid"><div class="hero-copy"><p class="eyebrow">SPARK &amp; SPECTRUM CIC · DERBY</p><h1>SEND support.<br>Emotional wellbeing.<br><span>A place to connect.</span></h1><p>We support children, young people and families in Derby, including those navigating neurodivergence, disabilities and medical needs. We also support women who feel isolated, struggle to manage their emotions or are experiencing low confidence.</p>
 <div class="hero-actions">
   <div class="hero-action">
@@ -90,16 +136,16 @@
 <section class="section" id="support-options"><div class="container"><h2>How can we help?</h2><p>Practical guidance, supportive sessions and community groups in Derby.</p><div class="support-options-grid">
 <a class="support-option" href="get-support.html#send"><span class="route-label">SEND SUPPORT</span><h3>For parents &amp; carers</h3><p>Guidance with special educational needs and disabilities (SEND), including paperwork and school support.</p><span>Find SEND support →</span></a>
 <a class="support-option" href="get-support.html#wellbeing"><span class="route-label">WELLBEING &amp; CONNECTION</span><h3>For women &amp; community</h3><p>Emotional wellbeing sessions and groups where you can feel heard and connect.</p><span>Explore sessions &amp; groups →</span></a>
-<a class="support-option" href="programmes.html#professional-support"><span class="route-label">SCHOOLS &amp; ORGANISATIONS</span><h3>For professionals &amp; partners</h3><p>Become a referral partner or book SEND training, a talk or a workshop for your setting.</p><span>Work with us →</span></a>
-</div><p><a class="text-link" href="our-work.html">For funders: our work and what funding can support</a></p></div></section>
-<section class="section soft" id="upcoming-events"><div class="container"><div class="section-heading"><h2>Coming up</h2><a class="text-link" href="whats-on.html">See what’s on</a></div>
-<article class="event-summary" id="chaii-chat" data-event-ends="2026-12-08T00:00:00+00:00" style="margin-top:20px"><div><p class="eyebrow"><time datetime="2026-12-07T10:00:00+00:00">Monday 7 December 2026 · 10 am</time></p><h3>Chaii &amp; Chat</h3><p>Join us for a cuppa and a chat with other women. Check the venue and joining details in our WhatsApp group, or <a class="text-link" href="mailto:sparkandspectrumcic@gmail.com?subject=Chaii%20and%20Chat">email us</a>.</p></div><a class="btn outline" href="https://chat.whatsapp.com/DSdzcUEW4hsGKoFnq0sKgy">Join our WhatsApp group</a></article>
-<article class="event-summary" data-event-ends="2026-12-08T13:00:00+00:00" style="margin-top:20px"><div><p class="eyebrow"><time datetime="2026-12-08T11:00:00+00:00">Tuesday 8 December 2026 · 11 am–1 pm</time></p><h3>Gem Your Frame</h3><p>Design and bedazzle a photo frame at this women-only Pause &amp; Create session. 4 Leopold Street, Derby, DE1 2HE. Tickets £10 including fees.</p></div><a class="btn outline" href="https://www.eventbrite.co.uk/e/design-bedazzle-your-photo-frame-womens-creative-connection-event-tickets-2005473402934">Book Gem Your Frame</a></article>
-<article class="event-summary" id="my-rizk" data-event-ends="2026-12-19T19:00:00+00:00" style="margin-top:20px">
-<div><p class="eyebrow"><time datetime="2026-12-19T16:00:00+00:00">Saturday 19 December 2026 · 4–7 pm</time></p>
+<a class="support-option" href="programmes.html#professional-support"><span class="route-label">SCHOOLS &amp; ORGANISATIONS</span><h3>For professionals &amp; partners</h3><p>Become a referral partner or book SEND training, a talk or a workshop for your setting.</p><span>Explore referrals and bookings →</span></a>
+</div><aside class="funder-link"><p><strong>For funders</strong> <span>See our community impact and what funding could support.</span></p><a class="text-link" href="our-work.html">Explore our work</a></aside></div></section>
+<section class="section soft" id="upcoming-events" aria-labelledby="upcoming-heading"><div class="container"><div class="section-heading"><h2 id="upcoming-heading">Upcoming events</h2><a class="text-link" href="whats-on.html">See all events and groups</a></div>
+<article class="event-summary" id="chaii-chat" data-event-ends="2026-12-08T00:00:00+00:00"><div><p class="event-date"><time datetime="2026-12-07T10:00:00+00:00">Monday 7 December 2026 · 10 am</time></p><h3>Chaii &amp; Chat</h3><p>Come for a cuppa and a chat with other women. Find venue details in the Chaii &amp; Chat WhatsApp group or <a class="text-link" href="mailto:sparkandspectrumcic@gmail.com?subject=Chaii%20and%20Chat">email us</a>.</p></div><a class="btn outline" href="https://chat.whatsapp.com/DSdzcUEW4hsGKoFnq0sKgy">Join Chaii &amp; Chat on WhatsApp</a></article>
+<article class="event-summary" data-event-ends="2026-12-08T13:00:00+00:00"><div><p class="event-date"><time datetime="2026-12-08T11:00:00+00:00">Tuesday 8 December 2026 · 11 am–1 pm</time></p><h3>Gem Your Frame</h3><p>Design and bedazzle a photo frame at this women-only Pause &amp; Create session.</p><p class="event-details">4 Leopold Street, Derby, DE1 2HE<br>£10 including fees.</p></div><a class="btn outline" href="https://www.eventbrite.co.uk/e/design-bedazzle-your-photo-frame-womens-creative-connection-event-tickets-2005473402934">Book Gem Your Frame</a></article>
+<article class="event-summary" id="my-rizk" data-event-ends="2026-12-19T19:00:00+00:00">
+<div><p class="event-date"><time datetime="2026-12-19T16:00:00+00:00">Saturday 19 December 2026 · 4–7 pm</time></p>
 <h3>Women’s Creative &amp; Wellness Evening at My Rizk</h3>
 <p>Join us for food, gem crafts, games and goody bags. Children’s tickets are available.</p>
-<p>My Rizk, 288 Burton Road, Derby, DE23 6AD. Free parking.</p></div>
+<p class="event-details">My Rizk, 288 Burton Road, Derby, DE23 6AD<br>Free parking.</p></div>
 <a class="btn outline" href="https://www.eventbrite.co.uk/e/womens-creative-wellness-evening-event-at-my-rizk-tickets-2005665342029">Book My Rizk tickets</a>
 </article>
 <p data-no-upcoming hidden>New dates will be listed here. <a class="text-link" href="whats-on.html#groups">Ask about regular groups and availability</a>.</p>
